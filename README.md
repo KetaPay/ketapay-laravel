@@ -9,8 +9,10 @@ On an older Laravel, use the [PHP library](https://github.com/KetaPay/ketapay-ph
 ## Install
 
 ```sh
-composer require ketapay/ketapay-laravel:@beta
+composer require ketapay/ketapay-laravel:@beta ketapay/ketapay-php:@beta
 ```
+
+Both need `@beta` while the packages are in beta: Composer applies a stability flag only to the package it is written on, so without the second one a fresh Laravel app (`minimum-stability: stable`) can't install the PHP library this package depends on.
 
 Laravel discovers the package. Add your keys to `.env`:
 
